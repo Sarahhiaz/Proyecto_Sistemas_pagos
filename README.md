@@ -20,7 +20,16 @@ El sistema cuenta con los siguientes módulos principales:
 * Resumen de pagos 📊
 * Validación de datos ingresados ✅
 
+## Requisitos 👀
 
+```text
+Java JDK 21
+Apache NetBeans 22
+Sistema operativo compatible con Java
+Git para control de versiones
+GitHub para almacenamiento del repositorio
+MongoDB para la persistencia de información
+```
 
 ## Instrucciones de instalación y ejecución
 
@@ -28,10 +37,10 @@ El sistema cuenta con los siguientes módulos principales:
 
 Antes de ejecutar el proyecto se recomienda tener instaladas las siguientes herramientas:
 
-```
+```text
 Java JDK 21
 Apache NetBeans 22
-MongoDBMongoDB Compass (opcional)
+MongoDB Community Server (MongoDB Compass es opcional)
 Git
 ```
 
@@ -41,7 +50,7 @@ El proyecto fue desarrollado utilizando **Java JDK 21**.
 
 Puede comprobar la versión instalada ejecutando:
 
-```
+```text
 java -version
 ```
 
@@ -49,7 +58,7 @@ Debe aparecer una versión correspondiente a Java 21.
 
 También puede comprobar el compilador con:
 
-```
+```text
 javac -version
 ```
 
@@ -61,14 +70,14 @@ El proyecto puede abrirse desde **Apache NetBeans 22**.
 
 Descarga oficial:
 
-[[Downloading Apache NetBeans 22](https://netbeans.apache.org/front/main/download/nb22/)]
+[Downloading Apache NetBeans 22](https://netbeans.apache.org/front/main/download/nb22/)
 
 Es importante verificar que NetBeans esté utilizando JDK 21.
 
 En NetBeans puede comprobarlo desde:
 
-```
-Tools→ Java Platforms
+```text
+Tools → Java Platforms
 ```
 
 Debe aparecer Java 21 dentro de las plataformas disponibles.
@@ -81,13 +90,13 @@ Para el almacenamiento de información se utiliza MongoDB.
 
 Puede utilizar:
 
-```
+```text
 MongoDB Community Server
 ```
 
 y opcionalmente:
 
-```
+```text
 MongoDB Compass
 ```
 
@@ -107,7 +116,7 @@ Descargar el archivo `.zip` del repositorio y descomprimirlo en una ubicación c
 
 Ejemplo:
 
-```
+```text
 C:\Proyectos\Sistemas_procesamientos_pagos
 ```
 
@@ -117,47 +126,26 @@ C:\Proyectos\Sistemas_procesamientos_pagos
 
 Si se tiene Git instalado, se puede utilizar:
 
-Ejemplo:
-
-```
+```text
 https://github.com/Sarahhiaz/Proyecto_Sistemas_pagos.git
 ```
 
-Después ingresar a la carpeta:
-
-```
- Sistemas_procesamientos_pagos
-```
-
-> 
+Después ingresar a la carpeta `Sistemas_procesamientos_pagos`.
 
 ---
 
 # Abrir el proyecto en NetBeans 📂
 
 1. Abrir Apache NetBeans 22.
-
 2. Seleccionar:
 
-```
-File→ Open Project
-```
-
-3. Buscar la carpeta:
-
-```
-Sistemas_procesamientos_pagos
+```text
+File → Open Project
 ```
 
-4. Seleccionarla y presionar:
-
-```
-Open Project
-```
-
+3. Buscar la carpeta `Sistemas_procesamientos_pagos`.
+4. Seleccionarla y presionar `Open Project`.
 5. Esperar que NetBeans cargue las clases, formularios y dependencias.
-
-
 
 ---
 
@@ -167,13 +155,14 @@ Antes de ejecutar el sistema, MongoDB debe encontrarse iniciado.
 
 La configuración local recomendada es:
 
-```
-Servidor: localhostPuerto: 27017
+```text
+Servidor: localhost
+Puerto: 27017
 ```
 
 La cadena de conexión local normalmente tendrá una estructura similar a:
 
-```
+```text
 mongodb://localhost:27017
 ```
 
@@ -181,15 +170,13 @@ La base de datos debe utilizar el nombre definido dentro del proyecto.
 
 > No deben incluirse credenciales reales en el repositorio ni en los archivos entregados.
 
----
-
 ## Plantilla de configuración
 
 Si el proyecto incluye un archivo de configuración para MongoDB, debe utilizarse únicamente como plantilla.
 
 Ejemplo:
 
-```
+```text
 MONGODB_URI=mongodb://localhost:27017
 MONGODB_DATABASE=sistema_pagos
 ```
@@ -198,7 +185,7 @@ Si MongoDB utiliza autenticación, deben colocarse las credenciales de prueba co
 
 Ejemplo de referencia:
 
-```
+```text
 MONGODB_URI=mongodb://USUARIO:CONTRASENA@localhost:27017
 ```
 
@@ -213,16 +200,10 @@ Dentro de la carpeta de entrega correspondiente a MongoDB se deben incluir los a
 Antes de ejecutar la aplicación se debe:
 
 1. Iniciar MongoDB.
-
-2. Crear o restaurar base de datos.
-
+2. Crear o restaurar la base de datos.
 3. Crear las colecciones requeridas.
-
 4. Importar los registros de prueba.
-
 5. Verificar que exista el usuario de prueba requerido para el Login.
-
----
 
 ---
 
@@ -230,23 +211,17 @@ Antes de ejecutar la aplicación se debe:
 
 El proyecto necesita las librerías correspondientes para trabajar con MongoDB.
 
-Si las dependencias aparecen correctamente dentro de:
-
-```
-Libraries
-```
-
-no es necesario realizar ninguna configuración adicional.
+Si las dependencias aparecen correctamente dentro de `Libraries`, no es necesario realizar ninguna configuración adicional.
 
 Si NetBeans muestra errores como:
 
-```
+```text
 package com.mongodb.client does not exist
 ```
 
 o:
 
-```
+```text
 cannot find symbol MongoClient
 ```
 
@@ -254,11 +229,7 @@ significa que el MongoDB Java Driver no está disponible en el proyecto.
 
 En ese caso se deben agregar las dependencias correspondientes al proyecto antes de compilar.
 
-Los driver se encuentran en la carpeta de drivers de mongoDB.zip junto a sus indicaciones para su descarga.
-
-
-
-
+Los drivers se encuentran en la carpeta de drivers de mongoDB.zip, junto a sus indicaciones para su descarga.
 
 ---
 
@@ -267,31 +238,25 @@ Los driver se encuentran en la carpeta de drivers de mongoDB.zip junto a sus ind
 Después de abrir el proyecto en NetBeans:
 
 1. Clic derecho sobre el proyecto.
-
 2. Seleccionar:
 
-```
+```text
 Clean and Build
 ```
 
 3. Esperar a que aparezca:
 
-```
+```text
 BUILD SUCCESSFUL
 ```
 
 Si aparecen errores, revisar primero:
 
 - JDK configurado.
-
 - Dependencias.
-
 - Conexión con MongoDB.
-
 - Imports.
-
 - Nombre de paquetes.
-
 - Clase principal.
 
 ---
@@ -301,58 +266,25 @@ Si aparecen errores, revisar primero:
 Una vez compilado correctamente:
 
 1. Clic derecho sobre el proyecto.
+2. Seleccionar `Run`.
 
-2. Seleccionar:
-
-```
-Run
-```
-
-También puede utilizarse el botón:
-
-```
-▶ Run Project
-```
+También puede utilizarse el botón `▶ Run Project`.
 
 NetBeans ejecutará la clase principal configurada.
 
-La clase inicial del proyecto se encuentra dentro del paquete:
+La clase inicial del proyecto se encuentra dentro del paquete `principal` y debe corresponder a `Main.java`.
 
-```
-principal
-```
+## Configurar la clase principal
 
-y debe corresponder a:
-
-```
-Main.java
-```
-
----
-
-# Configurar la clase principal
-
-Si NetBeans pregunta qué clase ejecutar, seleccionar:
-
-```
-principal.main
-```
+Si NetBeans pregunta qué clase ejecutar, seleccionar `principal.Main`.
 
 También puede configurarse desde:
 
-```
-Project→ Properties→ Run→ Main Class
-```
-
-Seleccionar:
-
-```
-principal.Main
+```text
+Project → Properties → Run → Main Class
 ```
 
-y guardar los cambios.
-
----
+Seleccionar `principal.Main` y guardar los cambios.
 
 ---
 
@@ -360,102 +292,33 @@ y guardar los cambios.
 
 ## El proyecto no ejecuta
 
-Verificar:
-
-```
-Java JDK 21 instaladoNetBeans configurado con JDK 21Clase principal configuradaDependencias disponibles
-```
-
----
+Verificar que Java JDK 21 esté instalado, que NetBeans esté configurado con JDK 21, que la clase principal esté configurada y que las dependencias estén disponibles.
 
 ## Error `cannot find symbol`
 
-Realizar:
-
-```
-Clean and Build
-```
-
-Si continúa, verificar imports, paquetes y dependencias.
-
----
+Realizar `Clean and Build`. Si continúa, verificar imports, paquetes y dependencias.
 
 ## Error relacionado con MongoDB
 
-Si aparece:
-
-```
-MongoTimeoutException
-```
-
-o un error de conexión similar, verificar:
+Si aparece `MongoTimeoutException` o un error de conexión similar, verificar:
 
 1. Que MongoDB esté iniciado.
-
 2. Que el puerto sea correcto.
-
 3. Que la URI sea correcta.
-
 4. Que la base de datos exista.
-
 5. Que las credenciales de prueba sean correctas si se utiliza autenticación.
-
----
 
 ## MongoDB no conecta en localhost
 
-Verificar que el servicio esté iniciado.
-
-En Windows se puede revisar desde:
-
-```
-Servicios→ MongoDB
-```
-
-También se puede abrir MongoDB Compass e intentar conectarse mediante:
-
-```
-mongodb://localhost:27017
-```
-
----
+Verificar que el servicio esté iniciado. En Windows se puede revisar desde `Servicios → MongoDB`. También se puede abrir MongoDB Compass e intentar conectarse mediante `mongodb://localhost:27017`.
 
 ## NetBeans utiliza otra versión de Java
 
-Ir a:
-
-```
-Tools→ Java Platforms
-```
-
-Agregar JDK 21 si no aparece.
-
-Después revisar:
-
-```
-Project→ Properties→ Libraries→ Java Platform
-```
-
-y seleccionar JDK 21.
-
----
+Ir a `Tools → Java Platforms` y agregar JDK 21 si no aparece. Después, revisar `Project → Properties → Libraries → Java Platform` y seleccionar JDK 21.
 
 ## La aplicación inicia desde una clase incorrecta
 
-Configurar:
-
-```
-Project→ Properties→ Run→ Main Class
-```
-
-y seleccionar:
-
-```
-principal.Main
-```
-
----
-
+Configurar `Project → Properties → Run → Main Class` y seleccionar `principal.Main`.
 ## Funcionalidades principales ⚙️
 
 * Registrar ventas utilizando un código único.
@@ -496,21 +359,8 @@ Entre las principales validaciones se encuentran:
 
 ## Desarrolladores 👥
 
-**Chavarria Diaz, Cristian Sarahi**
-
-GitHub:
-
-```
-Sarahhiaz
-```
-
-**Lopez Hernandez, Cristian Alexander**
-
-GitHub:
-
-```
-Lh21012-ux
-```
+* **Chavarria Diaz, Cristian Sarahi** - [Sarahhiaz 🐙](https://github.com/Sarahhiaz)
+* **Lopez Hernandez, Cristian Alexander** - [Lh21012-ux 🐙](https://github.com/Lh21012-ux)
 
 ## Herramientas utilizadas 🔨
 
@@ -525,8 +375,14 @@ Lh21012-ux
 
 
 
-## Licencia :closed_lock_with_key 🔐:
+## Enlaces de interés 🔎
 
+* Repositorio de GitHub: agregar enlace del repositorio del proyecto.
+* Documento técnico: agregar enlace cuando el documento se encuentre disponible.
+* Manual de usuario: agregar enlace cuando el manual se encuentre disponible.
+* Video de demostración: agregar enlace cuando el video se encuentre disponible.
+
+## Licencia :closed_lock_with_key 🔐:
 <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />Esta obra está bajo una <a rel="license" href="http://creativecommons.org/licenses/by-nc/4.0/">Licencia Creative Commons Atribución-NoComercial 4.0 Internacional</a>.
 
 Mira el archivo [LICENSE]() para mas detalles :scroll:
